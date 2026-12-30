@@ -1,0 +1,3 @@
+# The repository root .gitignore ignores *.urdf and *.stl; keep this folder's model files trackable.
+!*.urdf
+!meshes/*.stl

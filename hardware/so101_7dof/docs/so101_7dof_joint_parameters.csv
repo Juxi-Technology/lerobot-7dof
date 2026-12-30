@@ -1,0 +1,8 @@
+﻿index,joint_name,servo_id,parent_link,child_link,type,origin_xyz_m,origin_rpy_rad,axis_xyz_in_child,origin_in_base_zero_m,axis_in_base_zero,lower_rad,upper_rad,lower_deg,upper_deg
+1,shoulder_pan,1,base_link,shoulder_link,revolute,0.0388353 0 0.0624,3.14159 0 -3.14159,0 0 1,0.038835 0 0.0624,0 0 -1,-1.919860,1.919860,-110.000,110.000
+2,shoulder_lift,2,shoulder_link,upper_arm_link,revolute,-0.0303992 -0.0182778 -0.0542,-1.5708 -1.5708 0,0 0 1,0.069235 -0.018278 0.1166,0 1 0,-1.745330,1.745330,-100.000,100.000
+3,elbow_flex,3,upper_arm_link,lower_arm_link,revolute,-0.11257 -0.028 0,0 0 1.5708,0 0 1,0.097234 -0.018278 0.22917,0 1 0,-1.690000,1.562070,-96.830,89.500
+4,wrist_flex,4,lower_arm_link,wrist_yaw_link,revolute,-0.1349 0.0052 0,0 0 -1.5708,0 0 1,0.232134 -0.018277 0.23437,0 1 0,-1.658060,1.658060,-95.000,95.000
+5,wrist_yaw,5,wrist_yaw_link,wrist_roll_link,revolute,0 -0.063 0.01815,0 0 1.5707963,0 -1 0,0.295134 -0.000127 0.23437,0 0 -1,-1.579523,1.683955,-90.500,96.484
+6,wrist_roll,6,wrist_roll_link,gripper_link,revolute,-0.0517 0 0,1.5707963 0 1.5707963,0 0 1,0.346834 -0.000126 0.234371,-1 0 0,-2.879793,2.918344,-165.000,167.209
+7,gripper,7,gripper_link,moving_jaw_so101_v1_link,revolute,0.0202 0.0188 -0.0234,1.5708 0 0,0 0 1,0.370234 0.018674 0.254571,0 -1 0,-0.174533,1.745330,-10.000,100.000

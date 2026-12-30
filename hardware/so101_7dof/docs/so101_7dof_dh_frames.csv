@@ -1,0 +1,4 @@
+﻿transform,parent_frame,child_frame,xyz_m,rpy_rad,rpy_deg,note
+T_base_frame0,base_link,frame0,0.038835 0 0.1166,3.141593 0 0,180 0 0,DH 帧 0 在 base_link 中的位姿；原点在关节 1 轴线上（关节 1、2 公法线的起点），frame 0 的 +Z 即关节 1 shoulder_pan 轴（指向下方）
+T_frame6_gripper_link,frame6,gripper_link,-0.0202 0.0234 0,-1.570796 0 0,-90 0 0,DH 帧 6 到 gripper_link 的转换；frame 6 固连于 gripper_link，z6 为夹爪转轴
+T_frame6_tcp,frame6,gripper_frame_link,-0.0281 -0.074727 0.000218,-1.570796 0 3.141593,-90 0 180,DH 帧 6 到 TCP（gripper_frame_link）的转换；TCP 固连在 gripper_link 上，不随夹爪关节 q7 运动
